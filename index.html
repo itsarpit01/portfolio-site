@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arpit Thakur — Software Developer</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #060606;
@@ -74,13 +74,13 @@
   }
 
   .nav-logo {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 1.3rem;
-    font-weight: 800;
+    font-weight: 700;
     background: linear-gradient(135deg, #cc0000, #c9a84c);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    letter-spacing: -0.02em;
+    letter-spacing: 0.02em;
   }
 
   .nav-links {
@@ -178,9 +178,9 @@
   }
 
   .hero-name {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: clamp(3.2rem, 7.5vw, 6rem);
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1;
     letter-spacing: -0.03em;
     margin-bottom: 0.4rem;
@@ -283,9 +283,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 5rem;
-    font-weight: 800;
+    font-weight: 700;
     background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(168,85,247,0.15));
     position: relative;
     overflow: hidden;
@@ -309,7 +309,7 @@
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-size: 5rem;
-    font-weight: 800;
+    font-weight: 700;
   }
 
   .hero-scroll {
@@ -348,7 +348,7 @@
   }
 
   .section-title {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: clamp(2.2rem, 4.5vw, 3.2rem);
     font-weight: 700;
     line-height: 1.15;
@@ -400,9 +400,11 @@
   .stat-card:hover { border-color: rgba(59,130,246,0.3); }
 
   .stat-number {
-    font-family: 'Syne', sans-serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: -0.01em;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 2rem;
-    font-weight: 800;
+    font-weight: 700;
     background: linear-gradient(135deg, #cc0000, #c9a84c);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -500,7 +502,7 @@
   }
 
   .skill-cat-name {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.95rem;
     font-weight: 700;
     letter-spacing: 0.01em;
@@ -573,7 +575,7 @@
   }
 
   .project-name {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 1.2rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
@@ -604,6 +606,17 @@
     color: var(--muted);
   }
 
+  .project-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem; gap:10px; flex-wrap:wrap; }
+  .project-top .project-date { margin-bottom:0; }
+  .project-links { display:flex; gap:8px; }
+  .plink {
+    display:inline-flex; align-items:center; gap:5px; font-size:0.78rem; text-decoration:none;
+    padding:3px 11px; border-radius:100px; border:1px solid var(--border); color:var(--muted); transition:all 0.2s;
+  }
+  .plink.live { color:var(--cyan); border-color:rgba(232,201,109,0.35); }
+  .plink.live:hover { background:rgba(232,201,109,0.1); }
+  .plink:not(.live):hover { border-color:rgba(255,255,255,0.3); color:var(--white); }
+
   /* ── EXPERIENCE / CERTIFICATIONS ── */
   #experience { padding: 7rem 0; }
 
@@ -614,7 +627,7 @@
   }
 
   .exp-col-title {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 1rem;
     font-weight: 700;
     color: var(--muted);
@@ -658,7 +671,7 @@
   }
 
   .timeline-title {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.95rem;
     font-weight: 700;
     margin-bottom: 4px;
@@ -741,7 +754,7 @@
   }
 
   .edu-degree {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 1.05rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
@@ -970,7 +983,7 @@
         </div>
         <div class="about-stats reveal reveal-delay-3">
           <div class="stat-card">
-            <div class="stat-number">3+</div>
+            <div class="stat-number">6</div>
             <div class="stat-label">Projects Built</div>
           </div>
           <div class="stat-card">
@@ -1121,7 +1134,65 @@
     <h2 class="section-title reveal reveal-delay-1">Things I've <span class="accent">built</span></h2>
     <div class="projects-grid">
       <div class="project-card reveal">
-        <div class="project-date">June 2025</div>
+        <div class="project-top">
+          <div class="project-date">Oct 2026</div>
+        <div class="project-links">
+          <a class="plink live" href="https://library-management-iota-two.vercel.app/login" target="_blank" rel="noopener">🌐 Live</a>
+          <a class="plink" href="https://github.com/itsarpit01/library-management" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        </div>
+        <div class="project-name">Library Management System</div>
+        <p class="project-desc">Full-stack MERN library platform with role-based access control, borrowing lifecycles and automated fine calculation. Razorpay powers tiered memberships, fine settlements and receipts; secure double-opt-in account deletion uses SHA-256 tokens and Brevo email.</p>
+        <div class="project-tech">
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Express.js</span>
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Razorpay</span>
+          <span class="tech-pill">Brevo</span>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-top">
+          <div class="project-date">May – Oct 2026</div>
+        <div class="project-links">
+          <a class="plink live" href="https://taskflow-chi-pied-50.vercel.app/" target="_blank" rel="noopener">🌐 Live</a>
+          <a class="plink" href="https://github.com/itsarpit01/taskflow" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        </div>
+        <div class="project-name">TaskFlow — Team Task Manager</div>
+        <p class="project-desc">Team task manager with Admin/Member roles, JWT auth, bcrypt hashing and protected routes. REST APIs for projects, tasks, comments and dashboard (MVC + Zod validation), Kanban and List views, deployed with CI/CD via GitHub.</p>
+        <div class="project-tech">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express.js</span>
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">JWT</span>
+          <span class="tech-pill">Zod</span>
+          <span class="tech-pill">Vercel</span>
+        </div>
+      </div>
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-top">
+          <div class="project-date">July 2026</div>
+        <div class="project-links">
+          <a class="plink live" href="https://home-service-tau-jet.vercel.app/" target="_blank" rel="noopener">🌐 Live</a>
+          <a class="plink" href="https://github.com/itsarpit01/Home-Service" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        </div>
+        <div class="project-name">Home Service Provider Platform</div>
+        <p class="project-desc">Responsive home-service booking platform connecting users with providers across categories, with search, category filtering, provider listings, form validation, FAQ and interactive navigation. Deployed on Vercel.</p>
+        <div class="project-tech">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript</span>
+          <span class="tech-pill">Vercel</span>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-top">
+          <div class="project-date">June 2025</div>
+        </div>
         <div class="project-name">Attendance Management System</div>
         <p class="project-desc">A full-featured attendance tracking system for educational and organizational environments with automated reporting, role-based access control, secure login, and user-friendly dashboards.</p>
         <div class="project-tech">
@@ -1132,7 +1203,9 @@
         </div>
       </div>
       <div class="project-card reveal reveal-delay-1">
-        <div class="project-date">December 2024</div>
+        <div class="project-top">
+          <div class="project-date">December 2024</div>
+        </div>
         <div class="project-name">Event Countdown Timer</div>
         <p class="project-desc">A Windows Forms desktop application for tracking multiple event countdowns with real-time updates, customizable notifications, and robust error handling for invalid inputs.</p>
         <div class="project-tech">
@@ -1143,7 +1216,9 @@
         </div>
       </div>
       <div class="project-card reveal reveal-delay-2">
-        <div class="project-date">June 2024</div>
+        <div class="project-top">
+          <div class="project-date">June 2024</div>
+        </div>
         <div class="project-name">Real-Time Chat Application</div>
         <p class="project-desc">A multi-client real-time chat application supporting concurrent users through Java sockets and multi-threading, with a full Swing-based GUI for interactive communication.</p>
         <div class="project-tech">
@@ -1151,29 +1226,6 @@
           <span class="tech-pill">Sockets</span>
           <span class="tech-pill">Multi-threading</span>
           <span class="tech-pill">Swing</span>
-        </div>
-      </div>
-      <div class="project-card reveal reveal-delay-3">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
-          <div class="project-date">Deployed</div>
-          <div style="display:flex;gap:10px;">
-            <a href="https://taskflow-production-3758.up.railway.app" target="_blank" style="display:inline-flex;align-items:center;gap:5px;font-size:0.78rem;color:var(--cyan);text-decoration:none;border:1px solid rgba(6,182,212,0.3);padding:3px 10px;border-radius:100px;transition:all 0.2s;" onmouseover="this.style.background='rgba(6,182,212,0.08)'" onmouseout="this.style.background='transparent'">
-              🌐 Live
-            </a>
-            <a href="https://github.com/itsarpit01/taskflow" target="_blank" style="display:inline-flex;align-items:center;gap:5px;font-size:0.78rem;color:var(--muted);text-decoration:none;border:1px solid var(--border);padding:3px 10px;border-radius:100px;transition:all 0.2s;" onmouseover="this.style.borderColor='rgba(255,255,255,0.25)'" onmouseout="this.style.borderColor='var(--border)'">
-              GitHub
-            </a>
-          </div>
-        </div>
-        <div class="project-name">TaskFlow — Team Task Manager</div>
-        <p class="project-desc">A full-stack team collaboration tool with role-based access, kanban board, task tracking and real-time dashboard. Built and deployed on Railway.</p>
-        <div class="project-tech">
-          <span class="tech-pill">Node.js</span>
-          <span class="tech-pill">React</span>
-          <span class="tech-pill">SQLite</span>
-          <span class="tech-pill">JWT</span>
-          <span class="tech-pill">REST API</span>
-          <span class="tech-pill">Railway</span>
         </div>
       </div>
     </div>
